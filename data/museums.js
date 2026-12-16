@@ -1,0 +1,51 @@
+
+export const museums = [
+  {
+    id: 1,
+    name: 'Музей мамонта',
+    city: 'Якутск',
+    price: 500,
+    image: require('../assets/images/mammoth.jpg'),
+    description: 'История древних животных Якутии.',
+  },
+  {
+    id: 2,
+    name: 'Царство вечной мерзлоты',
+    city: 'Якутск',
+    price: 600,
+    image: require('../assets/images/permafrost.jpg'),
+    description: 'Ледяные скульптуры и подземные залы.',
+  },
+  {
+    id: 3,
+    name: 'Музей имени Е. М. Ярославского',
+    city: 'Якутск',
+    price: 350,
+    image: require('../assets/images/yaroslavsky.jpg'),
+    description: 'История, природа и культура Якутии.',
+  },
+  {
+    id: 4,
+    name: 'Музей-заповедник Дружба',
+    city: 'Усть-Алданский улус',
+    price: 400,
+    image: require('../assets/images/druzhba.jpg'),
+    description: 'Историко-архитектурный комплекс.',
+  },
+  {
+    id: 5,
+    name: 'Вилюйский краеведческий музей',
+    city: 'Вилюйск',
+    price: 250,
+    image: require('../assets/images/vilyuymuseum.jpg'),
+    description: 'История Вилюйского улуса.',
+  },
+  {
+    id: 6,
+    name: 'Черкехский музей',
+    city: 'Таттинский улус',
+    price: 300,
+    image: require('../assets/images/cherkekh.jpg'),
+    description: 'Культурное наследие народа саха.',
+  },
+];

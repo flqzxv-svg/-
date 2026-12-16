@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Aartyk",
+    "slug": "aartyk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F6F0"
+      }
+    },
+    "web": {},
+    "plugins": [
+      "expo-sqlite",
+      "expo-font"
+    ]
+  }
+}
