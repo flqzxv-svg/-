@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "Aartyk",
@@ -11,12 +12,18 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#F7F6F0"
-      }
+      },
+      "package": "com.flqzxx.aartyk"
     },
     "web": {},
     "plugins": [
       "expo-sqlite",
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8bf1a70f-9bec-494b-9939-432a2611f2af"
+      }
+    }
   }
 }
